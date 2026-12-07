@@ -1,0 +1,70 @@
+
+Frame 1: 74 bytes on wire (592 bits), 74 bytes captured
+Ethernet II, Src: 00:11:22:33:44:55, Dst: aa:bb:cc:dd:ee:ff
+    Destination: aa:bb:cc:dd:ee:ff
+    Source: 00:11:22:33:44:55
+    Type: IPv4 (0x0800)
+
+Internet Protocol Version 4
+    Source: 192.168.1.10
+    Destination: 142.250.183.14
+    Time to Live: 64
+    Protocol: TCP (6)
+
+Transmission Control Protocol
+    Source Port: 54321
+    Destination Port: 443
+    Sequence Number: 1000
+    Acknowledgment Number: 2000
+
+Frame 2: 60 bytes on wire (480 bits), 60 bytes captured
+Ethernet II, Src: 00:11:22:33:44:55, Dst: aa:bb:cc:dd:ee:ff
+    Destination: aa:bb:cc:dd:ee:ff
+    Source: 00:11:22:33:44:55
+    Type: IPv4 (0x0800)
+
+Internet Protocol Version 4
+    Source: 192.168.1.10
+    Destination: 8.8.8.8
+    Time to Live: 64
+    Protocol: UDP (17)
+
+User Datagram Protocol
+    Source Port: 54322
+    Destination Port: 53
+    Length: 40
+
+Frame 3: 74 bytes on wire (592 bits), 74 bytes captured
+Ethernet II, Src: 00:11:22:33:44:55, Dst: aa:bb:cc:dd:ee:ff
+    Destination: aa:bb:cc:dd:ee:ff
+    Source: 00:11:22:33:44:55
+    Type: IPv4 (0x0800)
+
+Internet Protocol Version 4
+    Source: 192.168.1.20
+    Destination: 192.168.1.1
+    Time to Live: 128
+    Protocol: TCP (6)
+
+Transmission Control Protocol
+    Source Port: 5000
+    Destination Port: 80
+    Sequence Number: 3000
+    Acknowledgment Number: 4000
+
+Frame 4: 60 bytes on wire (480 bits), 60 bytes captured
+Ethernet II, Src: 00:11:22:33:44:55, Dst: aa:bb:cc:dd:ee:ff
+    Destination: aa:bb:cc:dd:ee:ff
+    Source: 00:11:22:33:44:55
+    Type: IPv4 (0x0800)
+
+Internet Protocol Version 4
+    Source: 192.168.1.20
+    Destination: 8.8.4.4
+    Time to Live: 64
+    Protocol: UDP (17)
+
+User Datagram Protocol
+    Source Port: 53000
+    Destination Port: 53
+    Length: 32

@@ -1,0 +1,3 @@
+Hello!
+This is a UDP file transfer practical.
+File is transferred from sender to receiver using UDP sockets.
